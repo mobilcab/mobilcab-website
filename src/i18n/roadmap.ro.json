@@ -20,14 +20,14 @@
       "milestone": "M1",
       "status": "launch",
       "title": "Debitare — proiectare 3D + listă",
-      "body": "Desenezi mobilierul în 3D, salvezi în cloud (în cont) și scoți lista de piese — ce tai în atelier. Asta e baza: fără debitare, proiectul nu merită investit. Acum e pe Planul Gratuit (fără limită de export / descărcare). La lansarea abonamentelor, Debitare rămâne și ca plan plătit cu exporturi nelimitate."
+      "body": "Desenezi mobilierul în 3D, salvezi în cloud și scoți lista de piese. Export CSV pe formate RO (JQ / Darel / Salice), CSV pentru nesting către uneltele pe care le ai deja, plus Deviz & Ofertă din același proiect. Acum e pe Planul Gratuit (export nelimitat). La lansarea abonamentelor, Debitare rămâne și ca plan plătit cu exporturi nelimitate."
     },
     {
       "id": "nesting-offer",
       "milestone": "M2",
       "status": "inProgress",
-      "title": "Nesting + etichete + ofertă",
-      "body": "Nesting: așezi piesele pe plăci ca să tai eficient; tipărești etichete și calculezi costuri ca să dai o ofertă clară clientului. Pe Prețuri, asta e planul Atelier (Debitare + nesting + etichete + ofertă), când etapa e gata — nu neapărat în aceeași zi cu prima plată pe Debitare."
+      "title": "Nesting + etichete",
+      "body": "Nesting în Mobilcab: așezi piesele pe plăci ca să tai eficient; tipărești etichete de producție. Oferta din cutlist e deja pe Debitare; pe Atelier vine nesting-ul + etichetele. Pe Prețuri: planul Atelier, când etapa e gata — nu neapărat în aceeași zi cu prima plată pe Debitare."
     },
     {
       "id": "cnc-export",
@@ -58,7 +58,7 @@
         "id": "ce-inseamna-m2",
         "q": "Ce înseamnă M1–M5?",
         "a": [
-          "Sunt etapele de pe această pagină, în ordine. M1 = Debitare. M2 = nesting, etichete și ofertă (planul Atelier). M3 = export CNC (planul CNC). M4 = echipă (planul Producție). M5 = AI + randări (planul AI).",
+          "Sunt etapele de pe această pagină, în ordine. M1 = Debitare (3D + listă + CSV + Deviz & Ofertă). M2 = nesting + etichete (planul Atelier). M3 = export CNC (planul CNC). M4 = echipă (planul Producție). M5 = AI + randări (planul AI).",
           "Pe restul site-ului vorbim despre abonamente și lansarea plătită, nu despre coduri M."
         ]
       },

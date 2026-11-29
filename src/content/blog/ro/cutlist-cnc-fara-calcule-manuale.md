@@ -1,6 +1,6 @@
 ---
-title: "Cum faci lista de debitare fără să calculezi manual"
-description: "Unde apar greșelile pe hârtie, cum le eviți și ce schimbă o listă generată din proiectul 3D. Exemplu pe un corp de 600 mm — și ce e gata acum în Mobilcab versus exportul CNC pe Plan."
+title: "Cum faci lista de debitare (cutlist) fără să calculezi manual"
+description: "Cum faci o listă de debitare corectă: greșeli pe hârtie, cutlist din proiect 3D, exemplu corp 600 mm. Ce e gata în Mobilcab acum vs export CNC pe Plan."
 date: "2026-11-09"
 published: true
 ---
@@ -15,6 +15,8 @@ Un corp de jos arată simplu: laterale, blat, eventual poliță, spate, ușă. F
 - **cantul** se scade din dimensiunea de debitare, dacă lucrezi cu dimensiuni finite;
 - **rosturile ușilor** se scad din front;
 - **spatele** depinde de montaj (falț, canal, aplicat).
+
+Pentru ce coloane cere depozitul pe o **listă de debitare mobilier**, vezi [ghidul dedicat](/ro/blog/lista-debitare-mobilier/).
 
 Exemplu: corp de jos **600 mm**, **PAL 18 mm**, cant **ABS 2 mm** pe față:
 

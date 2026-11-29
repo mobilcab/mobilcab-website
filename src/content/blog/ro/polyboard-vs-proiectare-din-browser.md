@@ -1,6 +1,6 @@
 ---
-title: "Polyboard vs. proiectare din browser: ce se schimbă în atelier"
-description: "Desktop instalat vs. CAD în browser pe laptop: cost la început, unde stau proiectele, internet și când are sens fiecare — cu fapte publice despre Polyboard și ce oferă Mobilcab acum."
+title: "Software proiectare mobilă în browser vs Polyboard (desktop)"
+description: "CAD mobilă în browser vs Polyboard instalat: cost la început, unde stau proiectele, internet și când are sens fiecare — plus ce oferă Mobilcab acum pe Debitare."
 date: "2026-11-09"
 published: true
 ---

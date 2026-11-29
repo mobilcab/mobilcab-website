@@ -1,6 +1,6 @@
 ---
-title: "Program proiectare mobilă gratuit — ce opțiuni ai în 2026"
-description: "Ce înseamnă „gratuit” la proiectarea mobilei: Excel, SketchUp Free, desktop plătit și ce oferă Mobilcab acum pe proiectare 3D și listă de debitare."
+title: "Program proiectare mobilă gratuit / online — ce opțiuni ai în 2026"
+description: "Cauți un program de proiectare mobilă gratuit sau online, în browser? Excel, SketchUp Free, desktop plătit și ce oferă Mobilcab acum: 3D + listă de debitare."
 date: "2026-11-09"
 published: true
 ---
@@ -55,7 +55,7 @@ Nu înlocuiesc proiectarea 3D și nu calculează singure piesele dintr-un corp. 
 
 **Acum (etapa Debitare / M1):** proiectare 3D și **listă de debitare**, pe planul **Gratuit**, fără limită de export. După lansarea abonamentelor: pe Gratuit apar 3 exporturi; planul **Debitare** (plătit) păstrează exporturile nelimitate — detalii pe [Prețuri](/ro/preturi/).
 
-**Nu e încă în acest flux:** nesting, etichete, ofertă, export CNC — pe [Plan](/ro/roadmap/) (etape / planuri ulterioare: Atelier, CNC…).
+**Nu e încă în acest flux:** nesting pe placă în Mobilcab, etichete de producție, export CNC — pe [Plan](/ro/roadmap/). Lista CSV (JQ / Darel / Salice + nesting către unelte externe) și **Deviz & Ofertă** din proiect sunt pe Debitare.
 
 **Partener Fondator:** înscriere gratuită **doar în perioada de lansare** (înscrierile se închid odată cu lansarea abonamentelor); **primele 2 luni gratuite** pe planul ales — fără obligație de cumpărare. Detalii pe [Partener Fondator](/ro/founding-partner/).
 

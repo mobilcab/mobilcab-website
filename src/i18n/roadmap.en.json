@@ -20,14 +20,14 @@
       "milestone": "M1",
       "status": "launch",
       "title": "Cut list — 3D design + parts list",
-      "body": "Design furniture in 3D, save to the cloud (in your account), and get the parts list — what you cut in the workshop. That's the foundation: without a cut list, the project isn't worth investing in. Now it's on the Free plan (no export / download limit). When paid plans launch, Cut list also exists as a paid plan with unlimited exports."
+      "body": "Design furniture in 3D, save to the cloud, and get the parts list. CSV export uses RO cutting-centre layouts (JQ / Darel / Salice), a nesting CSV for tools you already have, plus Quote & Offer from the same project. Now on the Free plan (unlimited exports). When paid plans launch, Cut list also exists as a paid plan with unlimited exports."
     },
     {
       "id": "nesting-offer",
       "milestone": "M2",
       "status": "inProgress",
-      "title": "Nesting + labels + quotes",
-      "body": "Nesting: lay parts on sheets so you cut efficiently; print labels and work out costs so you can give the client a clear quote. On Pricing, that's the Atelier plan (Cut list + nesting + labels + quotes) when the stage is ready — not necessarily the same day as the first paid Cut list plan."
+      "title": "Nesting + labels",
+      "body": "In-app nesting: lay parts on sheets so you cut efficiently; print production labels. Quote from the cut list is already on Cut list; Atelier adds nesting + labels. On Pricing: the Atelier plan when the stage is ready — not necessarily the same day as the first paid Cut list plan."
     },
     {
       "id": "cnc-export",
@@ -58,7 +58,7 @@
         "id": "what-is-m2",
         "q": "What do M1–M5 mean?",
         "a": [
-          "They're the stages on this page, in order. M1 = Cut list. M2 = nesting, labels and quotes (Atelier plan). M3 = CNC export (CNC plan). M4 = team (Production plan). M5 = AI + renders (AI plan).",
+          "They're the stages on this page, in order. M1 = Cut list (3D + list + CSV + Quote & Offer). M2 = nesting + labels (Atelier plan). M3 = CNC export (CNC plan). M4 = team (Production plan). M5 = AI + renders (AI plan).",
           "Elsewhere on the site we talk about subscriptions and paid launch, not M-codes."
         ]
       },

@@ -1,6 +1,6 @@
 ---
-title: "Polyboard, PRO100, SketchList 3D, Cabinet Vision și Mobilcab — o privire neutră"
-description: "Ce sunt aceste programe de proiectare pentru mobilă: model de licență, prețuri publice unde există, și ce documentează producătorii despre CNC (fișier pentru mașină) — fără clasament."
+title: "PRO100, Polyboard, SketchList, Cabinet Vision și Mobilcab — comparație"
+description: "Alternativă la PRO100 sau Polyboard? Licențe, prețuri publice RO (~18k RON pe pachete PRO100), CNC documentat, și ce e gata acum în Mobilcab (3D + listă + CSV) — fără clasament."
 date: "2026-11-09"
 published: true
 ---
@@ -30,13 +30,15 @@ Polyboard (PolyBoard 8) e software de proiectare a mobilei, instalat pe calculat
 
 ## PRO100
 
-PRO100 e software de proiectare a mobilei (bucătării, dulapuri etc.), instalat pe Windows. Prețurile de mai jos sunt de pe **Pro100 USA** ([pro100usa.com](https://www.pro100usa.com/)) — canal de distribuție SUA; alte piețe pot avea alte oferte.
+PRO100 e software de proiectare a mobilei (bucătării, dulapuri etc.), instalat pe Windows. În România e distribuit de **AA Soft** ([pro100.ro](https://pro100.ro/)) ca stack **PRO100 + AACOM++ + CUT Player** (proiectare → ofertă → nesting). Prețurile SUA de pe Pro100 USA rămân de referință internațională; pe piața RO contează pachetele locale.
 
-**Licență.** **Achiziție unică** (plătești o dată), fără abonament lunar; licența pe **stick USB de protecție** ([pricing table](https://www.pro100usa.com/pricing-table)).
+**Licență (RO).** Desktop Windows, licență perpetuă pe pachet (revânzători). Demo cu limite pe [pro100.ro](https://pro100.ro/).
 
-**Preț public (Pro100 USA).** Pro100 v7: **USD $3,144.99** o dată; cu Kray: **USD $3,444.95**. Pachet CNC separat: **USD $2,695**; design + CNC: **USD $5,839.99** (fără Kray), pe pagina CNC ([CNC cabinet design](https://www.pro100usa.com/industries-included/cnc-cabinet-design-software)). Demo fără expirare; nu salvează proiectul și nu exportă lista de debitare ([pricing table](https://www.pro100usa.com/pricing-table)).
+**Preț public RO (revânzător, nov. 2026).** Pe [licentesoft.ro](https://www.licentesoft.ro/PRO100-v-6-Design-CUT-Librarie-de-baza): pachet **Design + CUT + librărie bază** (PRO100 v7 Pro + AACOM++ v8 Pro + CUT Player v3 Pro) ≈ **18.410 RON** (cu TVA pe pagină); cu librărie extinsă ≈ **21.985 RON**. Sumele se pot schimba — reconfirmă pe sursă.
 
-**CNC (conform Pro100 USA).** Pachet opțional: operații de găurire/frezare pe piese; export **DXF** (desen 2D) sau fișiere native pentru HOMAG, SCM, Biesse, Felder, HOLZ-HER ș.a. Producătorul afirmă explicit: **nu** generează G-code (comenzile pe care le execută mașina) și **nu** face nesting (așezare pe placă) — acelea rămân în CAM (programul care pregătește fișierul de mașină) ([CNC page](https://www.pro100usa.com/industries-included/cnc-cabinet-design-software)).
+**Preț public (Pro100 USA, referință).** Pro100 v7: **USD $3,144.99** o dată; cu Kray: **USD $3,444.95** ([pricing table](https://www.pro100usa.com/pricing-table)).
+
+**Nesting / CNC.** Pe RO, nesting-ul e tipic **CUT Player** (nu G-code nativ ca Kabinest/PYTHA). Canalul SUA documentează DXF / fișiere mașină pe pachete CNC, fără G-code generat în PRO100 ([CNC page](https://www.pro100usa.com/industries-included/cnc-cabinet-design-software)).
 
 ## SketchList 3D
 
@@ -64,14 +66,14 @@ Mobilcab e un program de proiectare (CAD) pentru mobilă care rulează în brows
 
 **Licență / preț.** Site-ul descrie aplicația ca **gratuită** pe Debitare (proiectare 3D și listă) până lansarea abonamentelor. **Prețurile standard în RON nu sunt publicate** pe site (noiembrie 2026). Programul Partener Fondator: înscriere gratuită doar în perioada de lansare; **primele 2 luni gratuite** pe planul ales — detalii pe pagina programului.
 
-**Etape.** Planul public (M1–M5): debitare; nesting (așezare pe placă), etichete și ofertă; export CNC; echipă și partajare; AI (sugestii) și randări (imagini pentru client). Exportul CNC e anunțat ca etapă ulterioară, nu ca funcție disponibilă acum.
+**Ce e gata acum.** Proiectare 3D, listă de debitare cu cant, export CSV pe layout-uri **JQ / Darel / Salice**, Deviz & Ofertă din același proiect (tipar / HTML), salvare cloud și `.mcab`. Nesting pe placă și export CNC rămân pe etape ulterioare — până atunci poți exporta un CSV pentru nesting către uneltele pe care le ai deja (RomCut, OptimCut, DebOptim etc.).
 
-**CNC.** Pe site, exportul CNC e listat ca etapă viitoare (M3), nu ca capabilitate livrată în etapa curentă.
+**Vs PRO100 pe RO.** Mobilcab: un flux în browser, fără ~18k RON upfront și fără trei programe separate. PRO100: catalog dens, AACOM, CUT — mature pe desktop.
 
 ## Surse
 
 - Polyboard: [wooddesigner.org/product/polyboard](https://wooddesigner.org/product/polyboard/), [polyboard-software-tools](https://wooddesigner.org/polyboard-software-tools/)
-- PRO100: [pro100usa.com/pricing-table](https://www.pro100usa.com/pricing-table), [CNC page](https://www.pro100usa.com/industries-included/cnc-cabinet-design-software)
+- PRO100 RO: [pro100.ro](https://pro100.ro/), [licentesoft pachet Design+CUT](https://www.licentesoft.ro/PRO100-v-6-Design-CUT-Librarie-de-baza); SUA: [pro100usa.com/pricing-table](https://www.pro100usa.com/pricing-table)
 - SketchList 3D: [sketchlist.com/pricing](https://sketchlist.com/pricing/)
 - Cabinet Vision: [Hexagon landing $99/mo](https://go.mi.hexagon.com/l/980223/2023-08-02/3667yn), [Nexus CABINET VISION](https://nexus.hexagon.com/home/product/cabinet-vision/)
 - Mobilcab: mobilcab.com (Plan, Prețuri, Partener Fondator)

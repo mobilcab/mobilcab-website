@@ -1,6 +1,6 @@
 ---
-title: "Prima sesiune în Mobilcab: ce faci, în ordine"
-description: "Cont, proiect 3D, listă de debitare, salvare în cloud și export CSV sau .mcab — pe laptop, în browser, pe ce e gata acum."
+title: "Prima sesiune Mobilcab: proiectare 3D și listă de debitare, în ordine"
+description: "CAD mobilă fără instalare: cont, proiect 3D, listă de debitare, cloud, export CSV sau .mcab — pe laptop, în browser."
 date: "2026-11-09"
 published: true
 ---

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Mobilcab — from idea to cut list, straight from your browser",
-    "description": "Furniture design software (CAD) in the browser, on a laptop. Now: 3D design and cut lists. Nesting (parts on the sheet) and CNC (machine file) come later, by stage."
+    "description": "Furniture design software and cut lists from 3D, in the browser. CAD on a laptop, CSV for cutting centres, no install. Sheet nesting and CNC come later, by stage."
   },
   "hero": {
     "title": "From idea to cut list, straight from your browser.",
@@ -35,7 +35,7 @@
       },
       {
         "title": "Workshop-ready cut list",
-        "body": "From the 3D project you automatically get the full parts table (exact sizes, quantities, edgebanding and materials) plus **project totals** (surface area for each board type and linear metres of edgebanding) — ready to export as CSV (Excel-style table) and send to a cutting centre or use for a quick cost estimate. (Nesting — laying parts on the sheet — and full quoting come in the next stage).",
+        "body": "From the 3D project you get the parts table (sizes, quantities, edgebanding, materials) with project totals. CSV export uses Romanian cutting-centre layouts (**JQ / Darel / Salice**), plus a **nesting CSV** for RomCut, OptimCut, or DebOptim. From Cutlist you also open **Quote & Offer** (print / HTML). In-app sheet nesting comes in a later stage.",
         "sampleCsvLabel": "Download a real cut-list sample (.csv)"
       }
     ]
@@ -48,7 +48,7 @@
     "videos": [
       { "title": "3D design", "caption": "A corner kitchen cabinet from scratch, in under 10 minutes." },
       { "title": "Cut list", "caption": "From the design you get the cut list: parts, sizes, quantities and materials." },
-      { "title": "Save and export", "caption": "Project in the cloud (in your account); CSV (Excel-style table) or .mcab (Mobilcab project file) when you need it." }
+      { "title": "Save and export", "caption": "Cloud + JQ/Darel/Salice or nesting CSV, quote & offer, or .mcab when you need it." }
     ]
   },
   "pricing": {
