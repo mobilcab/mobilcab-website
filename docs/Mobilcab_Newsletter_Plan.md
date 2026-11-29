@@ -93,6 +93,7 @@ La implementare:
 | Canal | Rol |
 |---|---|
 | Newsletter noutăți (acest plan) | Email lunar de produs pentru lista de noutăți |
+| Follow-up activare ziua 3 | Email one-shot per cont din app ([Mobilcab_Activation_Followup_Plan.md](./Mobilcab_Activation_Followup_Plan.md)); nu e broadcast pe Noutăți |
 | Comunicare Partener Fondator | Ritm de transparență separat; nu se amestecă conținutul |
 | Al doilea email din lună | Doar lansări urgente sau probleme rezolvate |
 
